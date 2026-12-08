@@ -3,66 +3,163 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TecnoGlobal - Infraestructura Tecnológica</title>
+    <title>TecnoGlobal — Infraestructura y Equipos Empresariales</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <header>
-        <nav aria-label="Navegación principal">
-            <div class="logo">Tecno<span>Global</span></div>
-            <ul>
-                <li><a href="index.html" class="active">Inicio</a></li>
-                <li><a href="about.html">Corporativo</a></li>
-                <li><a href="catalog.html">Catálogo de Activos</a></li>
-                <li><a href="contact.html">Contacto</a></li>
-            </ul>
-        </nav>
+    <header class="encabezado-sitio">
+        <div class="contenedor barra-navegacion">
+            <a href="index.html" class="marca-principal" aria-label="Inicio de TecnoGlobal">
+                <img src="img/logo-tecnoglobal.jpg" alt="Emblema de TecnoGlobal" class="marca-emblema">
+                <span class="marca-texto">
+                    <strong>TecnoGlobal</strong>
+                    <small>SERVIDORES · REDES · ALMACENAMIENTO</small>
+                </span>
+            </a>
+
+            <nav aria-label="Navegación principal">
+                <ul class="menu-principal">
+                    <li><a href="index.html" class="activo">Inicio</a></li>
+                    <li><a href="about.html">Corporativo</a></li>
+                    <li><a href="catalog.html">Catálogo</a></li>
+                    <li><a href="contact.html">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
-    <main>
-        <section class="hero-grid">
-            <article class="card">
-                <h1>Infraestructura Tecnológica y Equipos de Grado Empresarial</h1>
-                <p>Bienvenido al portal global de <strong>TecnoGlobal</strong>. Proveemos soluciones avanzadas de cómputo de alto rendimiento, servidores escalables y componentes de arquitectura crítica para corporaciones globales.</p>
-                <p>Nuestra plataforma integra estándares modernos de visualización y procesamiento dinámico de catálogos mediante esquemas estructurados certificados.</p>
-            </article>
+    <main class="contenedor">
+        <!-- Portada principal con bloque editorial y composicion de fotos -->
+        <section class="portada-editorial">
+            <div class="portada-texto">
+                <span class="etiqueta-superior">INFRAESTRUCTURA CORPORATIVA · EDICIÓN TÉCNICA</span>
+                <h1>La base sólida para <em>operar sin interrupciones.</em></h1>
+                <p>
+                    Integre servidores de alto rendimiento, redes escalables y almacenamiento crítico
+                    respaldado por catálogos estructurados con validación estricta en español.
+                </p>
 
-            <aside class="card">
-                <h2>Estado Global</h2>
-                <p>Infraestructura sincronizada en tiempo real mediante bases de datos distribuidas y validadas por esquemas de alta seguridad.</p>
-                <p>Operación continua con monitoreo activo y respaldo de inventario empresarial.</p>
-            </aside>
+                <div class="acciones-portada">
+                    <a href="catalog.html" class="boton boton-primario">Explorar el catálogo &rarr;</a>
+                    <a href="about.html" class="boton boton-secundario">Conoce la empresa</a>
+                </div>
+            </div>
+
+            <div class="portada-galeria" aria-label="Vistas de infraestructura tecnológica">
+                <figure class="postal postal-principal">
+                    <span class="sello-postal">GRADO EMPRESARIAL</span>
+                    <img src="img/postal-principal.jpg" alt="Sala de servidores de alta disponibilidad de TecnoGlobal">
+                    <figcaption>Centro de Datos Principal</figcaption>
+                </figure>
+
+                <figure class="postal postal-secundaria">
+                    <img src="img/postal-secundaria.jpg" alt="Bastidores de red y cableado estructurado">
+                    <figcaption>Arquitectura de Red y Cómputo</figcaption>
+                </figure>
+            </div>
         </section>
 
-        <section class="features-grid">
-            <div class="card tarjeta-atajo atajo-uno">
-                <div>
+        <!-- Indicadores clave del inventario y operacion -->
+        <section class="franja-indicadores" aria-label="Indicadores operativos">
+            <div class="indicador-item">
+                <strong>12</strong>
+                <span>equipos certificados en catálogo</span>
+            </div>
+            <div class="indicador-item">
+                <strong>4</strong>
+                <span>líneas de solución empresarial</span>
+            </div>
+            <div class="indicador-item">
+                <strong>3</strong>
+                <span>regiones de cobertura activa</span>
+            </div>
+            <div class="indicador-item">
+                <strong>100%</strong>
+                <span>con ficha técnica y respaldo</span>
+            </div>
+        </section>
+
+        <!-- Bloque de estado global con fotografia de respaldo -->
+        <section class="bloque-estado">
+            <div class="bloque-estado-contenido">
+                <span class="etiqueta-clara">ESTADO GLOBAL</span>
+                <h2>Operación continua con validación estructurada.</h2>
+                <p>
+                    Cada equipo listado en nuestra plataforma cuenta con especificaciones técnicas
+                    verificadas, disponibilidad actualizada y esquemas de datos íntegros.
+                </p>
+            </div>
+            <div class="bloque-estado-imagen">
+                <img src="img/banner-operaciones.jpg" alt="Supervisión técnica de infraestructura corporativa">
+            </div>
+        </section>
+
+        <!-- Tres atajos unicos hacia las secciones principales -->
+        <section class="seccion-atajos" aria-label="Accesos directos">
+            <div class="encabezado-seccion">
+                <span class="etiqueta-superior">ACCESO DIRECTO</span>
+                <h2>Explora cada área del portal</h2>
+            </div>
+
+            <div class="rejilla-atajos">
+                <article class="tarjeta-atajo">
                     <h3>Identidad y Respaldo</h3>
-                    <p>Conozca nuestra misión, visión estratégica, pilares operativos y estándares de ingeniería corporativa.</p>
-                </div>
-                <a href="about.html" class="btn btn-atajo">Perfil Institucional &rarr;</a>
-            </div>
+                    <p>Conozca nuestra misión, visión institucional, estándares operativos y trayectoria técnica.</p>
+                    <a href="about.html" class="boton boton-primario">Perfil Institucional &rarr;</a>
+                </article>
 
-            <div class="card tarjeta-atajo atajo-dos">
-                <div>
+                <article class="tarjeta-atajo">
                     <h3>Inventario de Equipos</h3>
-                    <p>Consulte la disponibilidad en tiempo real de servidores, redes, almacenamiento y sistemas críticos.</p>
-                </div>
-                <a href="catalog.html" class="btn btn-atajo">Catálogo de Equipos &rarr;</a>
-            </div>
+                    <p>Consulte las fichas técnicas y disponibilidad de servidores, redes, almacenamiento y estaciones.</p>
+                    <a href="catalog.html" class="boton boton-primario">Catálogo de Equipos &rarr;</a>
+                </article>
 
-            <div class="card tarjeta-atajo atajo-tres">
-                <div>
+                <article class="tarjeta-atajo">
                     <h3>Soporte y Cotizaciones</h3>
-                    <p>Comuníquese directamente con nuestras divisiones de ventas corporativas, logística y asistencia técnica.</p>
-                </div>
-                <a href="contact.html" class="btn btn-atajo">Mesa de Atención Técnica &rarr;</a>
+                    <p>Envíe consultas técnicas, solicitudes de cotización o requerimientos de despliegue corporativo.</p>
+                    <a href="contact.html" class="boton boton-primario">Mesa de Atención Técnica &rarr;</a>
+                </article>
             </div>
         </section>
     </main>
 
-    <footer>
-        <p>&copy; 2026 TecnoGlobal Soluciones Corporativas S.A. Todos los derechos reservados.</p>
+    <footer class="pie-sitio">
+        <div class="contenedor pie-contenido">
+            <div class="pie-marca">
+                <div class="marca-principal marca-clara">
+                    <img src="img/logo-tecnoglobal.jpg" alt="Emblema de TecnoGlobal" class="marca-emblema">
+                    <span class="marca-texto">
+                        <strong>TecnoGlobal</strong>
+                        <small>SERVIDORES · REDES · ALMACENAMIENTO</small>
+                    </span>
+                </div>
+                <p>Soluciones de infraestructura tecnológica y equipamiento empresarial con estándares estructurados.</p>
+            </div>
+
+            <div class="pie-columna">
+                <h4>NAVEGACIÓN</h4>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="about.html">Corporativo</a></li>
+                    <li><a href="catalog.html">Catálogo</a></li>
+                    <li><a href="contact.html">Contacto</a></li>
+                </ul>
+            </div>
+
+            <div class="pie-columna">
+                <h4>DIVISIONES</h4>
+                <ul>
+                    <li><a href="catalog.html">Servidores y Cómputo</a></li>
+                    <li><a href="catalog.html">Redes y Conectividad</a></li>
+                    <li><a href="catalog.html">Almacenamiento Crítico</a></li>
+                    <li><a href="contact.html">Soporte Técnico</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="contenedor pie-base">
+            <p>&copy; 2026 TecnoGlobal Soluciones Corporativas S.A. Todos los derechos reservados.</p>
+        </div>
     </footer>
 </body>
 </html>
