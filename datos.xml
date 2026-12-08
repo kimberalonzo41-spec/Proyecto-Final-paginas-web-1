@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE inventario SYSTEM "datos.dtd">
+<inventario>
+    <producto>
+        <codigo>SRV-9010</codigo>
+        <nombre>Servidor Empresarial en Bastidor Serie R750</nombre>
+        <categoria>Servidores de Centro de Datos</categoria>
+        <proveedor>Tecnologías Dell Global</proveedor>
+        <stock>34 unidades</stock>
+        <garantia>3 Años en Sitio</garantia>
+        <precio>$4,850.00</precio>
+    </producto>
+    <producto>
+        <codigo>SRV-9025</codigo>
+        <nombre>Servidor de Alta Densidad Serie DL380</nombre>
+        <categoria>Servidores de Centro de Datos</categoria>
+        <proveedor>Sistemas Empresariales HP</proveedor>
+        <stock>19 unidades</stock>
+        <garantia>3 Años Global</garantia>
+        <precio>$5,200.00</precio>
+    </producto>
+    <producto>
+        <codigo>RED-4050</codigo>
+        <nombre>Conmutador Administrable de 48 Puertos</nombre>
+        <categoria>Redes y Conectividad</categoria>
+        <proveedor>Sistemas Cisco Internacional</proveedor>
+        <stock>50 unidades</stock>
+        <garantia>Garantía de por vida</garantia>
+        <precio>$2,350.00</precio>
+    </producto>
+    <producto>
+        <codigo>ALM-7012</codigo>
+        <nombre>Cabina de Almacenamiento en Red de 24 TB</nombre>
+        <categoria>Almacenamiento Masivo</categoria>
+        <proveedor>Soluciones Sinología Global</proveedor>
+        <stock>28 unidades</stock>
+        <garantia>5 Años Limitada</garantia>
+        <precio>$1,950.00</precio>
+    </producto>
+    <producto>
+        <codigo>IA-3080</codigo>
+        <nombre>Acelerador Gráfico de Núcleos Tensoriales A100</nombre>
+        <categoria>Inteligencia Artificial</categoria>
+        <proveedor>Corporación NVIDIA</proveedor>
+        <stock>12 unidades</stock>
+        <garantia>3 Años Empresarial</garantia>
+        <precio>$9,800.00</precio>
+    </producto>
+    <producto>
+        <codigo>ENE-1100</codigo>
+        <nombre>Sistema de Alimentación Ininterrumpida 3000VA</nombre>
+        <categoria>Energía Crítica</categoria>
+        <proveedor>Energía Schneider Electric</proveedor>
+        <stock>45 unidades</stock>
+        <garantia>2 Años Reemplazo</garantia>
+        <precio>$1,120.00</precio>
+    </producto>
+    <producto>
+        <codigo>SRV-9050</codigo>
+        <nombre>Servidor Modular de Alta Capacidad B200</nombre>
+        <categoria>Servidores de Centro de Datos</categoria>
+        <proveedor>Sistemas Cisco Internacional</proveedor>
+        <stock>21 unidades</stock>
+        <garantia>3 Años en Sitio</garantia>
+        <precio>$6,100.00</precio>
+    </producto>
+    <producto>
+        <codigo>RED-5100</codigo>
+        <nombre>Enrutador Central Empresarial Serie 1001</nombre>
+        <categoria>Redes y Conectividad</categoria>
+        <proveedor>Sistemas Cisco Internacional</proveedor>
+        <stock>15 unidades</stock>
+        <garantia>5 Años Global</garantia>
+        <precio>$7,450.00</precio>
+    </producto>
+    <producto>
+        <codigo>ALM-8200</codigo>
+        <nombre>Matriz de Almacenamiento Ultrarrápido 500T</nombre>
+        <categoria>Almacenamiento Masivo</categoria>
+        <proveedor>Tecnologías Dell Global</proveedor>
+        <stock>8 unidades</stock>
+        <garantia>5 Años Empresarial</garantia>
+        <precio>$14,200.00</precio>
+    </producto>
+    <producto>
+        <codigo>IA-4090</codigo>
+        <nombre>Unidad de Procesamiento Gráfico Avanzado H100</nombre>
+        <categoria>Inteligencia Artificial</categoria>
+        <proveedor>Corporación NVIDIA</proveedor>
+        <stock>6 unidades</stock>
+        <garantia>3 Años Empresarial</garantia>
+        <precio>$24,500.00</precio>
+    </producto>
+    <producto>
+        <codigo>SEG-2020</codigo>
+        <nombre>Cortafuegos de Nueva Generación Serie 5220</nombre>
+        <categoria>Seguridad Perimetral</categoria>
+        <proveedor>Redes Seguras Palo Alto</proveedor>
+        <stock>30 unidades</stock>
+        <garantia>3 Años Soporte 24/7</garantia>
+        <precio>$8,900.00</precio>
+    </producto>
+    <producto>
+        <codigo>INF-6000</codigo>
+        <nombre>Gabinete Metálico Cerrado 42U para Servidores</nombre>
+        <categoria>Infraestructura Física</categoria>
+        <proveedor>Energía Schneider Electric</proveedor>
+        <stock>60 unidades</stock>
+        <garantia>10 Años Estructural</garantia>
+        <precio>$950.00</precio>
+    </producto>
+</inventario>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TecnoGlobal - Catálogo de Activos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav aria-label="Navegación principal">
+            <div class="logo">Tecno<span>Global</span></div>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="about.html">Corporativo</a></li>
+                <li><a href="catalog.html" class="active">Catálogo de Activos</a></li>
+                <li><a href="contact.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="card">
+            <h1>Catálogo Global de Equipos y Servidores</h1>
+            <p>Inventario sincronizado dinámicamente mediante motor de transformación XSLT a partir de nuestra base de datos distribuida en XML con validación estricta por esquema DTD.</p>
+            <div id="contenedor-catalogo" class="table-wrapper"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 TecnoGlobal Soluciones Corporativas S.A. Todos los derechos reservados.</p>
+    </footer>
+
+    <script>
+        async function cargarCatalogoXML() {
+            try {
+                const [xmlRes, xslRes] = await Promise.all([
+                    fetch('datos.xml'),
+                    fetch('catalogo.xsl')
+                ]);
+                const xmlText = await xmlRes.text();
+                const xslText = await xslRes.text();
+
+                const parser = new DOMParser();
+                const xmlDoc = parser.parseFromString(xmlText, 'text/xml');
+                const xslDoc = parser.parseFromString(xslText, 'text/xml');
+
+                const processor = new XSLTProcessor();
+                processor.importStylesheet(xslDoc);
+                const resultFragment = processor.transformToFragment(xmlDoc, document);
+
+                const contenedor = document.getElementById('contenedor-catalogo');
+                contenedor.innerHTML = '';
+                contenedor.appendChild(resultFragment);
+            } catch (error) {
+                console.error('Error cargando catálogo XML:', error);
+            }
+        }
+        window.addEventListener('DOMContentLoaded', cargarCatalogoXML);
+    </script>
+</body>
+</html>

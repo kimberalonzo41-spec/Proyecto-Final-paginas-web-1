@@ -1,0 +1,9 @@
+<!ELEMENT inventario (producto+)>
+<!ELEMENT producto (codigo, nombre, categoria, proveedor, stock, garantia, precio)>
+<!ELEMENT codigo (#PCDATA)>
+<!ELEMENT nombre (#PCDATA)>
+<!ELEMENT categoria (#PCDATA)>
+<!ELEMENT proveedor (#PCDATA)>
+<!ELEMENT stock (#PCDATA)>
+<!ELEMENT garantia (#PCDATA)>
+<!ELEMENT precio (#PCDATA)>
