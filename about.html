@@ -3,81 +3,141 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TecnoGlobal - Información Corporativa</title>
+    <title>TecnoGlobal — Información Corporativa</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <header>
-        <nav aria-label="Navegación principal">
-            <div class="logo">Tecno<span>Global</span></div>
-            <ul>
-                <li><a href="index.html">Inicio</a></li>
-                <li><a href="about.html" class="active">Corporativo</a></li>
-                <li><a href="catalog.html">Catálogo de Activos</a></li>
-                <li><a href="contact.html">Contacto</a></li>
-            </ul>
-        </nav>
-    </header>
-    
-    <main>
-        <article class="card perfil-corporativo">
-            <div class="encabezado-seccion">
-                <span class="etiqueta-corporativa">Identidad Institucional</span>
-                <h1>Perfil Corporativo y Visión Global</h1>
-                <p class="subtitulo-seccion">Soluciones de infraestructura crítica, equipos de alto rendimiento y soporte especializado para organizaciones de gran escala.</p>
-            </div>
-            
-            <section class="bloque-info">
-                <h2>Nuestra Misión</h2>
-                <p>Liderar el sector global de suministro de componentes tecnológicos de alto rendimiento y soluciones de infraestructura crítica, garantizando soporte técnico especializado, trazabilidad de inventarios en tiempo real y estándares rigurosos de calidad de clase mundial para corporaciones de alta exigencia. Nos comprometemos a proveer plataformas tecnológicas robustas que maximicen la continuidad operativa de nuestros socios comerciales.</p>
-                <p>Asimismo, buscamos simplificar la cadena de suministro internacional de centros de datos mediante procesos automatizados, distribución logística de precisión y una consultoría técnica permanente que impulse la eficiencia, la seguridad perimetral y la adaptabilidad de las empresas frente a los constantes cambios del mercado digital global.</p>
-            </section>
+    <header class="encabezado-sitio">
+        <div class="contenedor barra-navegacion">
+            <a href="index.html" class="marca-principal" aria-label="Inicio de TecnoGlobal">
+                <span class="marca-emblema" aria-hidden="true">TG</span>
+                <span class="marca-texto">
+                    <strong>TecnoGlobal</strong>
+                    <small>SERVIDORES · REDES · ALMACENAMIENTO</small>
+                </span>
+            </a>
 
-            <section class="bloque-info">
-                <h2>Visión Estratégica y Futuro Tecnológico</h2>
-                <p>Nuestra visión corporativa se fundamenta en consolidar un ecosistema digital interconectado donde la automatización y la inteligencia artificial optimicen la gestión de centros de datos a escala global. Aspiramos a ser el socio tecnológico de referencia para las principales multinacionales, impulsando la transformación digital mediante arquitecturas seguras, eficientes y altamente escalables que respondan a los desafíos más complejos de la industria moderna.</p>
-                <p>Asimismo, proyectamos una expansión sostenida hacia infraestructuras verdes y centros de procesamiento de datos sostenibles, integrando prácticas ecológicas avanzadas sin comprometer el rendimiento ni la potencia computacional que nuestros clientes corporativos demandan en sus operaciones críticas diarias.</p>
-            </section>
-
-            <section class="bloque-info">
-                <h2>Pilares Operativos y Cobertura</h2>
-                <div class="rejilla-pilares">
-                    <div class="pilar-item">
-                        <h3>Disponibilidad Continua</h3>
-                        <p>Protocolos de respuesta ágil, verificación de existencias y planificación logística para evitar interrupciones en operaciones esenciales.</p>
-                    </div>
-                    <div class="pilar-item">
-                        <h3>Trazabilidad de Activos</h3>
-                        <p>Registro estructurado de modelos, categorías, proveedores, garantías y precios unitarios para auditorías técnicas y compras corporativas.</p>
-                    </div>
-                    <div class="pilar-item">
-                        <h3>Acompañamiento Técnico</h3>
-                        <p>Orientación especializada en selección de servidores, redes, almacenamiento masivo, respaldo energético y seguridad perimetral.</p>
-                    </div>
-                </div>
-            </section>
-
-            <section class="bloque-info">
-                <h2>Arquitectura y Estándares del Portal</h2>
-                <ul class="lista-estandar">
-                    <li><strong>Estructura Web:</strong> Marcado semántico en HTML5 y formularios con validación de datos de alta confiabilidad.</li>
-                    <li><strong>Diseño Visual:</strong> Hojas de estilo en cascada (CSS3) con variables globales, distribución adaptable y paleta azul lavanda de alto contraste.</li>
-                    <li><strong>Gestión de Datos:</strong> Repositorios estructurados en XML sincronizados, esquemas de validación DTD y hojas de transformación XSLT.</li>
+            <nav aria-label="Navegación principal">
+                <ul class="menu-principal">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="about.html" class="activo">Corporativo</a></li>
+                    <li><a href="catalog.html">Catálogo</a></li>
+                    <li><a href="contact.html">Contacto</a></li>
                 </ul>
-            </section>
+            </nav>
+        </div>
+    </header>
 
-            <section class="bloque-info bloque-contacto-ejecutivo">
-                <h2>Contacto Ejecutivo</h2>
-                <div class="datos-ejecutivos">
-                    <p><strong>Correo Electrónico de Soporte:</strong> soporte.corporativo@gmail.com</p>
-                    <p><strong>Director de Tecnología:</strong> Ing. Kimber Alonzo (contacto.kimberalonzo@gmail.com)</p>
+    <main class="contenedor">
+        <section class="encabezado-pagina">
+            <span class="etiqueta-superior">IDENTIDAD INSTITUCIONAL</span>
+            <h1>Perfil Corporativo y Visión Global</h1>
+            <p>Soluciones de infraestructura crítica, equipos de alto rendimiento y soporte especializado para organizaciones de gran escala.</p>
+        </section>
+
+        <section class="rejilla-dos-columnas">
+            <article class="tarjeta-seccion">
+                <div>
+                    <h2>Nuestra Misión</h2>
+                    <p>
+                        Liderar el sector global de suministro de componentes tecnológicos de alto rendimiento y soluciones de infraestructura crítica, garantizando soporte técnico especializado, trazabilidad de inventarios en tiempo real y estándares rigurosos de calidad de clase mundial para corporaciones de alta exigencia.
+                    </p>
+                    <p>
+                        Asimismo, buscamos simplificar la cadena de suministro internacional de centros de datos mediante procesos automatizados, distribución logística de precisión y consultoría técnica permanente.
+                    </p>
                 </div>
-            </section>
-        </article>
+            </article>
+
+            <article class="tarjeta-seccion">
+                <div>
+                    <h2>Visión Estratégica y Futuro Tecnológico</h2>
+                    <p>
+                        Consolidar un ecosistema digital interconectado donde la automatización y la inteligencia artificial optimicen la gestión de centros de datos a escala global, siendo referentes en arquitecturas seguras, eficientes y escalables.
+                    </p>
+                    <p>
+                        Proyectamos una expansión sostenida hacia infraestructuras verdes y centros de procesamiento de datos sostenibles sin comprometer el rendimiento corporativo.
+                    </p>
+                </div>
+            </article>
+        </section>
+
+        <section class="bloque-estado">
+            <div class="bloque-estado-contenido">
+                <span class="etiqueta-clara">RESPALDO OPERATIVO</span>
+                <h2>Pilares Operativos y Cobertura</h2>
+                <ul class="lista-limpia">
+                    <li><strong>Disponibilidad Continua:</strong> Protocolos de respuesta ágil, verificación de existencias y planificación logística.</li>
+                    <li><strong>Trazabilidad de Activos:</strong> Registro estructurado de modelos, categorías, proveedores, garantías y precios unitarios.</li>
+                    <li><strong>Acompañamiento Técnico:</strong> Orientación especializada en servidores, redes, almacenamiento masivo y respaldo energético.</li>
+                </ul>
+            </div>
+            <div class="bloque-estado-imagen">
+                <img src="img/soporte-datacenter.jpg" alt="Supervisión técnica en sala de servidores corporativa">
+            </div>
+        </section>
+
+        <section class="rejilla-dos-columnas">
+            <article class="tarjeta-seccion">
+                <div>
+                    <h3>Arquitectura y Estándares del Portal</h3>
+                    <ul class="lista-limpia">
+                        <li><strong>Estructura Web:</strong> Marcado semántico en HTML5 y formularios con validación de datos.</li>
+                        <li><strong>Diseño Visual:</strong> Hoja de estilo en cascada (CSS3) adaptable y de alto contraste.</li>
+                        <li><strong>Gestión de Datos:</strong> Repositorios estructurados en XML, validación DTD y transformación XSLT.</li>
+                    </ul>
+                </div>
+            </article>
+
+            <article class="tarjeta-seccion">
+                <div>
+                    <img src="img/modulo-servidor.jpg" alt="Módulo de hardware corporativo de alto rendimiento" class="tarjeta-foto">
+                    <h3>Contacto Ejecutivo</h3>
+                    <ul class="lista-limpia">
+                        <li><strong>Correo Electrónico de Soporte:</strong> soporte.corporativo@gmail.com</li>
+                        <li><strong>Director de Tecnología:</strong> Ing. Kimber Alonzo (contacto.kimberalonzo@gmail.com)</li>
+                    </ul>
+                </div>
+            </article>
+        </section>
     </main>
 
-    <footer>
-        <p>&copy; 2026 TecnoGlobal Soluciones Corporativas S.A. Todos los derechos reservados.</p>
+    <footer class="pie-sitio">
+        <div class="contenedor pie-contenido">
+            <div class="pie-marca">
+                <div class="marca-principal">
+                    <span class="marca-emblema" aria-hidden="true">TG</span>
+                    <span class="marca-texto">
+                        <strong>TecnoGlobal</strong>
+                        <small>SERVIDORES · REDES · ALMACENAMIENTO</small>
+                    </span>
+                </div>
+                <p>Soluciones de infraestructura tecnológica y equipamiento empresarial con estándares estructurados.</p>
+            </div>
+
+            <div class="pie-columna">
+                <h4>NAVEGACIÓN</h4>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="about.html">Corporativo</a></li>
+                    <li><a href="catalog.html">Catálogo</a></li>
+                    <li><a href="contact.html">Contacto</a></li>
+                </ul>
+            </div>
+
+            <div class="pie-columna">
+                <h4>DIVISIONES</h4>
+                <ul>
+                    <li><a href="catalog.html#servidores">Servidores y Cómputo</a></li>
+                    <li><a href="catalog.html#redes">Redes y Conectividad</a></li>
+                    <li><a href="catalog.html#almacenamiento">Almacenamiento Crítico</a></li>
+                    <li><a href="contact.html">Soporte Técnico</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="contenedor pie-base">
+            <p>&copy; 2026 TecnoGlobal Soluciones Corporativas S.A. Todos los derechos reservados.</p>
+        </div>
     </footer>
 </body>
 </html>

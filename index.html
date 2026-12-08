@@ -10,7 +10,7 @@
     <header class="encabezado-sitio">
         <div class="contenedor barra-navegacion">
             <a href="index.html" class="marca-principal" aria-label="Inicio de TecnoGlobal">
-                <img src="img/logo-tecnoglobal.jpg" alt="Emblema de TecnoGlobal" class="marca-emblema">
+                <span class="marca-emblema" aria-hidden="true">TG</span>
                 <span class="marca-texto">
                     <strong>TecnoGlobal</strong>
                     <small>SERVIDORES · REDES · ALMACENAMIENTO</small>
@@ -29,7 +29,6 @@
     </header>
 
     <main class="contenedor">
-        <!-- Portada principal con bloque editorial y composicion de fotos -->
         <section class="portada-editorial">
             <div class="portada-texto">
                 <span class="etiqueta-superior">INFRAESTRUCTURA CORPORATIVA · EDICIÓN TÉCNICA</span>
@@ -40,46 +39,44 @@
                 </p>
 
                 <div class="acciones-portada">
-                    <a href="catalog.html" class="boton boton-primario">Explorar el catálogo &rarr;</a>
-                    <a href="about.html" class="boton boton-secundario">Conoce la empresa</a>
+                    <a href="#acceso-directo" class="boton boton-primario">Explorar el Catálogo &rarr;</a>
+                    <a href="#acceso-directo" class="boton boton-secundario">Conocer la Empresa</a>
                 </div>
             </div>
 
             <div class="portada-galeria" aria-label="Vistas de infraestructura tecnológica">
                 <figure class="postal postal-principal">
                     <span class="sello-postal">GRADO EMPRESARIAL</span>
-                    <img src="img/postal-principal.jpg" alt="Sala de servidores de alta disponibilidad de TecnoGlobal">
+                    <img src="img/racks-servidores.jpg" alt="Bastidores de servidores de alta disponibilidad de TecnoGlobal">
                     <figcaption>Centro de Datos Principal</figcaption>
                 </figure>
 
                 <figure class="postal postal-secundaria">
-                    <img src="img/postal-secundaria.jpg" alt="Bastidores de red y cableado estructurado">
+                    <img src="img/fibra-red.jpg" alt="Conexiones de fibra óptica y cableado de red estructurado">
                     <figcaption>Arquitectura de Red y Cómputo</figcaption>
                 </figure>
             </div>
         </section>
 
-        <!-- Indicadores clave del inventario y operacion -->
         <section class="franja-indicadores" aria-label="Indicadores operativos">
             <div class="indicador-item">
                 <strong>12</strong>
-                <span>equipos certificados en catálogo</span>
+                <span>Equipos certificados en catálogo</span>
             </div>
             <div class="indicador-item">
                 <strong>4</strong>
-                <span>líneas de solución empresarial</span>
+                <span>Líneas de solución empresarial</span>
             </div>
             <div class="indicador-item">
                 <strong>3</strong>
-                <span>regiones de cobertura activa</span>
+                <span>Regiones de cobertura activa</span>
             </div>
             <div class="indicador-item">
                 <strong>100%</strong>
-                <span>con ficha técnica y respaldo</span>
+                <span>Con ficha técnica y respaldo</span>
             </div>
         </section>
 
-        <!-- Bloque de estado global con fotografia de respaldo -->
         <section class="bloque-estado">
             <div class="bloque-estado-contenido">
                 <span class="etiqueta-clara">ESTADO GLOBAL</span>
@@ -90,33 +87,38 @@
                 </p>
             </div>
             <div class="bloque-estado-imagen">
-                <img src="img/banner-operaciones.jpg" alt="Supervisión técnica de infraestructura corporativa">
+                <img src="img/datos-ondas.jpg" alt="Visualización de flujo de datos y telemetría de red">
             </div>
         </section>
 
-        <!-- Tres atajos unicos hacia las secciones principales -->
-        <section class="seccion-atajos" aria-label="Accesos directos">
+        <section id="acceso-directo" class="seccion-atajos" aria-label="Accesos directos">
             <div class="encabezado-seccion">
                 <span class="etiqueta-superior">ACCESO DIRECTO</span>
-                <h2>Explora cada área del portal</h2>
+                <h2>Explore cada área del portal</h2>
             </div>
 
             <div class="rejilla-atajos">
                 <article class="tarjeta-atajo">
-                    <h3>Identidad y Respaldo</h3>
-                    <p>Conozca nuestra misión, visión institucional, estándares operativos y trayectoria técnica.</p>
+                    <div>
+                        <h3>Identidad y Respaldo</h3>
+                        <p>Conozca nuestra misión, visión institucional, estándares operativos y trayectoria técnica.</p>
+                    </div>
                     <a href="about.html" class="boton boton-primario">Perfil Institucional &rarr;</a>
                 </article>
 
                 <article class="tarjeta-atajo">
-                    <h3>Inventario de Equipos</h3>
-                    <p>Consulte las fichas técnicas y disponibilidad de servidores, redes, almacenamiento y estaciones.</p>
+                    <div>
+                        <h3>Inventario de Equipos</h3>
+                        <p>Consulte las fichas técnicas y disponibilidad de servidores, redes, almacenamiento y estaciones.</p>
+                    </div>
                     <a href="catalog.html" class="boton boton-primario">Catálogo de Equipos &rarr;</a>
                 </article>
 
                 <article class="tarjeta-atajo">
-                    <h3>Soporte y Cotizaciones</h3>
-                    <p>Envíe consultas técnicas, solicitudes de cotización o requerimientos de despliegue corporativo.</p>
+                    <div>
+                        <h3>Soporte y Cotizaciones</h3>
+                        <p>Envíe consultas técnicas, solicitudes de cotización o requerimientos de despliegue corporativo.</p>
+                    </div>
                     <a href="contact.html" class="boton boton-primario">Mesa de Atención Técnica &rarr;</a>
                 </article>
             </div>
@@ -126,8 +128,8 @@
     <footer class="pie-sitio">
         <div class="contenedor pie-contenido">
             <div class="pie-marca">
-                <div class="marca-principal marca-clara">
-                    <img src="img/logo-tecnoglobal.jpg" alt="Emblema de TecnoGlobal" class="marca-emblema">
+                <div class="marca-principal">
+                    <span class="marca-emblema" aria-hidden="true">TG</span>
                     <span class="marca-texto">
                         <strong>TecnoGlobal</strong>
                         <small>SERVIDORES · REDES · ALMACENAMIENTO</small>
@@ -149,9 +151,9 @@
             <div class="pie-columna">
                 <h4>DIVISIONES</h4>
                 <ul>
-                    <li><a href="catalog.html">Servidores y Cómputo</a></li>
-                    <li><a href="catalog.html">Redes y Conectividad</a></li>
-                    <li><a href="catalog.html">Almacenamiento Crítico</a></li>
+                    <li><a href="catalog.html#servidores">Servidores y Cómputo</a></li>
+                    <li><a href="catalog.html#redes">Redes y Conectividad</a></li>
+                    <li><a href="catalog.html#almacenamiento">Almacenamiento Crítico</a></li>
                     <li><a href="contact.html">Soporte Técnico</a></li>
                 </ul>
             </div>

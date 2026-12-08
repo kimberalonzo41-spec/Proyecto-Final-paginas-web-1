@@ -3,60 +3,256 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TecnoGlobal - Catálogo de Activos</title>
+    <title>TecnoGlobal — Catálogo de Activos</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <header>
-        <nav aria-label="Navegación principal">
-            <div class="logo">Tecno<span>Global</span></div>
-            <ul>
-                <li><a href="index.html">Inicio</a></li>
-                <li><a href="about.html">Corporativo</a></li>
-                <li><a href="catalog.html" class="active">Catálogo de Activos</a></li>
-                <li><a href="contact.html">Contacto</a></li>
-            </ul>
-        </nav>
+    <header class="encabezado-sitio">
+        <div class="contenedor barra-navegacion">
+            <a href="index.html" class="marca-principal" aria-label="Inicio de TecnoGlobal">
+                <span class="marca-emblema" aria-hidden="true">TG</span>
+                <span class="marca-texto">
+                    <strong>TecnoGlobal</strong>
+                    <small>SERVIDORES · REDES · ALMACENAMIENTO</small>
+                </span>
+            </a>
+
+            <nav aria-label="Navegación principal">
+                <ul class="menu-principal">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="about.html">Corporativo</a></li>
+                    <li><a href="catalog.html" class="activo">Catálogo</a></li>
+                    <li><a href="contact.html">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
-    <main>
-        <section class="card">
+    <main class="contenedor">
+        <section class="encabezado-pagina">
+            <span class="etiqueta-superior">INVENTARIO CERTIFICADO</span>
             <h1>Catálogo Global de Equipos y Servidores</h1>
-            <p>Inventario sincronizado dinámicamente mediante motor de transformación XSLT a partir de nuestra base de datos distribuida en XML con validación estricta por esquema DTD.</p>
-            <div id="contenedor-catalogo" class="table-wrapper"></div>
+            <p id="estado-filtro">Inventario sincronizado a partir de nuestra base de datos estructurada con validación técnica y disponibilidad actualizada.</p>
+        </section>
+
+        <section class="tabla-envoltura" aria-label="Tabla de equipos en catálogo">
+            <table class="tabla-datos">
+                <thead>
+                    <tr>
+                        <th>Código SKU</th>
+                        <th>Activo / Descripción</th>
+                        <th>Categoría</th>
+                        <th>Proveedor Global</th>
+                        <th>Stock Disponible</th>
+                        <th>Garantía</th>
+                        <th>Precio Unitario</th>
+                    </tr>
+                </thead>
+                <tbody id="cuerpo-catalogo">
+                    <tr data-division="servidores">
+                        <td><strong>SRV-9010</strong></td>
+                        <td>Servidor Empresarial en Bastidor Serie R750</td>
+                        <td>Servidores de Centro de Datos</td>
+                        <td>Tecnologías Dell Global</td>
+                        <td>34 unidades</td>
+                        <td>3 Años en Sitio</td>
+                        <td><strong>$4,850.00</strong></td>
+                    </tr>
+                    <tr data-division="servidores">
+                        <td><strong>SRV-9025</strong></td>
+                        <td>Servidor de Alta Densidad Serie DL380</td>
+                        <td>Servidores de Centro de Datos</td>
+                        <td>Sistemas Empresariales HP</td>
+                        <td>19 unidades</td>
+                        <td>3 Años Global</td>
+                        <td><strong>$5,200.00</strong></td>
+                    </tr>
+                    <tr data-division="redes">
+                        <td><strong>RED-4050</strong></td>
+                        <td>Conmutador Administrable de 48 Puertos</td>
+                        <td>Redes y Conectividad</td>
+                        <td>Sistemas Cisco Internacional</td>
+                        <td>50 unidades</td>
+                        <td>Garantía de por vida</td>
+                        <td><strong>$2,350.00</strong></td>
+                    </tr>
+                    <tr data-division="almacenamiento">
+                        <td><strong>ALM-7012</strong></td>
+                        <td>Cabina de Almacenamiento en Red de 24 TB</td>
+                        <td>Almacenamiento Masivo</td>
+                        <td>Soluciones Sinología Global</td>
+                        <td>28 unidades</td>
+                        <td>5 Años Limitada</td>
+                        <td><strong>$1,950.00</strong></td>
+                    </tr>
+                    <tr data-division="servidores">
+                        <td><strong>IA-3080</strong></td>
+                        <td>Acelerador Gráfico de Núcleos Tensoriales A100</td>
+                        <td>Inteligencia Artificial</td>
+                        <td>Corporación NVIDIA</td>
+                        <td>12 unidades</td>
+                        <td>3 Años Empresarial</td>
+                        <td><strong>$9,800.00</strong></td>
+                    </tr>
+                    <tr data-division="redes">
+                        <td><strong>ENE-1100</strong></td>
+                        <td>Sistema de Alimentación Ininterrumpida 3000VA</td>
+                        <td>Energía Crítica</td>
+                        <td>Energía Schneider Electric</td>
+                        <td>45 unidades</td>
+                        <td>2 Años Reemplazo</td>
+                        <td><strong>$1,120.00</strong></td>
+                    </tr>
+                    <tr data-division="servidores">
+                        <td><strong>SRV-9050</strong></td>
+                        <td>Servidor Modular de Alta Capacidad B200</td>
+                        <td>Servidores de Centro de Datos</td>
+                        <td>Sistemas Cisco Internacional</td>
+                        <td>21 unidades</td>
+                        <td>3 Años en Sitio</td>
+                        <td><strong>$6,100.00</strong></td>
+                    </tr>
+                    <tr data-division="redes">
+                        <td><strong>RED-5100</strong></td>
+                        <td>Enrutador Central Empresarial Serie 1001</td>
+                        <td>Redes y Conectividad</td>
+                        <td>Sistemas Cisco Internacional</td>
+                        <td>15 unidades</td>
+                        <td>5 Años Global</td>
+                        <td><strong>$7,450.00</strong></td>
+                    </tr>
+                    <tr data-division="almacenamiento">
+                        <td><strong>ALM-8200</strong></td>
+                        <td>Matriz de Almacenamiento Ultrarrápido 500T</td>
+                        <td>Almacenamiento Masivo</td>
+                        <td>Tecnologías Dell Global</td>
+                        <td>8 unidades</td>
+                        <td>5 Años Empresarial</td>
+                        <td><strong>$14,200.00</strong></td>
+                    </tr>
+                    <tr data-division="servidores">
+                        <td><strong>IA-4090</strong></td>
+                        <td>Unidad de Procesamiento Gráfico Avanzado H100</td>
+                        <td>Inteligencia Artificial</td>
+                        <td>Corporación NVIDIA</td>
+                        <td>6 unidades</td>
+                        <td>3 Años Empresarial</td>
+                        <td><strong>$24,500.00</strong></td>
+                    </tr>
+                    <tr data-division="redes">
+                        <td><strong>SEG-2020</strong></td>
+                        <td>Cortafuegos de Nueva Generación Serie 5220</td>
+                        <td>Seguridad Perimetral</td>
+                        <td>Redes Seguras Palo Alto</td>
+                        <td>30 unidades</td>
+                        <td>3 Años Soporte 24/7</td>
+                        <td><strong>$8,900.00</strong></td>
+                    </tr>
+                    <tr data-division="almacenamiento">
+                        <td><strong>INF-6000</strong></td>
+                        <td>Gabinete Metálico Cerrado 42U para Servidores</td>
+                        <td>Infraestructura Física</td>
+                        <td>Energía Schneider Electric</td>
+                        <td>60 unidades</td>
+                        <td>10 Años Estructural</td>
+                        <td><strong>$950.00</strong></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="rejilla-dos-columnas">
+            <article class="tarjeta-seccion">
+                <div>
+                    <img src="img/modulo-servidor.jpg" alt="Unidad de cómputo y almacenamiento empresarial" class="tarjeta-foto">
+                    <h3>Cómputo y Almacenamiento Certificado</h3>
+                    <p>Equipos probados para cargas de trabajo continuas, virtualización y bases de datos corporativas.</p>
+                </div>
+            </article>
+
+            <div class="bloque-estado">
+                <div class="bloque-estado-contenido">
+                    <span class="etiqueta-clara">COTIZACIONES Y DESPLIEGUE</span>
+                    <h2>¿Necesita un volumen específico o asesoría técnica?</h2>
+                    <p>Solicite disponibilidad para compras corporativas, configuraciones a medida o integración con su centro de datos.</p>
+                    <div class="acciones-portada">
+                        <a href="contact.html" class="boton boton-secundario">Solicitar cotización &rarr;</a>
+                    </div>
+                </div>
+                <div class="bloque-estado-imagen">
+                    <img src="img/fibra-red.jpg" alt="Conectividad de fibra óptica en infraestructura de red">
+                </div>
+            </div>
         </section>
     </main>
 
-    <footer>
-        <p>&copy; 2026 TecnoGlobal Soluciones Corporativas S.A. Todos los derechos reservados.</p>
+    <footer class="pie-sitio">
+        <div class="contenedor pie-contenido">
+            <div class="pie-marca">
+                <div class="marca-principal">
+                    <span class="marca-emblema" aria-hidden="true">TG</span>
+                    <span class="marca-texto">
+                        <strong>TecnoGlobal</strong>
+                        <small>SERVIDORES · REDES · ALMACENAMIENTO</small>
+                    </span>
+                </div>
+                <p>Soluciones de infraestructura tecnológica y equipamiento empresarial con estándares estructurados.</p>
+            </div>
+
+            <div class="pie-columna">
+                <h4>NAVEGACIÓN</h4>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="about.html">Corporativo</a></li>
+                    <li><a href="catalog.html">Catálogo</a></li>
+                    <li><a href="contact.html">Contacto</a></li>
+                </ul>
+            </div>
+
+            <div class="pie-columna">
+                <h4>DIVISIONES</h4>
+                <ul>
+                    <li><a href="catalog.html#servidores">Servidores y Cómputo</a></li>
+                    <li><a href="catalog.html#redes">Redes y Conectividad</a></li>
+                    <li><a href="catalog.html#almacenamiento">Almacenamiento Crítico</a></li>
+                    <li><a href="contact.html">Soporte Técnico</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="contenedor pie-base">
+            <p>&copy; 2026 TecnoGlobal Soluciones Corporativas S.A. Todos los derechos reservados.</p>
+        </div>
     </footer>
 
     <script>
-        async function cargarCatalogoXML() {
-            try {
-                const [xmlRes, xslRes] = await Promise.all([
-                    fetch('datos.xml'),
-                    fetch('catalogo.xsl')
-                ]);
-                const xmlText = await xmlRes.text();
-                const xslText = await xslRes.text();
+        (function () {
+            const etiquetas = {
+                servidores: "Mostrando división: Servidores y Cómputo.",
+                redes: "Mostrando división: Redes y Conectividad.",
+                almacenamiento: "Mostrando división: Almacenamiento Crítico."
+            };
 
-                const parser = new DOMParser();
-                const xmlDoc = parser.parseFromString(xmlText, 'text/xml');
-                const xslDoc = parser.parseFromString(xslText, 'text/xml');
+            function aplicarDivision() {
+                const division = window.location.hash.replace("#", "").toLowerCase();
+                const filas = document.querySelectorAll("#cuerpo-catalogo tr");
+                const estado = document.getElementById("estado-filtro");
 
-                const processor = new XSLTProcessor();
-                processor.importStylesheet(xslDoc);
-                const resultFragment = processor.transformToFragment(xmlDoc, document);
+                if (!etiquetas[division]) {
+                    filas.forEach(fila => { fila.style.display = ""; });
+                    estado.textContent = "Inventario sincronizado a partir de nuestra base de datos estructurada con validación técnica y disponibilidad actualizada.";
+                    return;
+                }
 
-                const contenedor = document.getElementById('contenedor-catalogo');
-                contenedor.innerHTML = '';
-                contenedor.appendChild(resultFragment);
-            } catch (error) {
-                console.error('Error cargando catálogo XML:', error);
+                filas.forEach(fila => {
+                    fila.style.display = fila.dataset.division === division ? "" : "none";
+                });
+                estado.textContent = etiquetas[division] + " Seleccione Catálogo en el menú superior para ver todos los equipos.";
             }
-        }
-        window.addEventListener('DOMContentLoaded', cargarCatalogoXML);
+
+            window.addEventListener("hashchange", aplicarDivision);
+            aplicarDivision();
+        })();
     </script>
 </body>
 </html>

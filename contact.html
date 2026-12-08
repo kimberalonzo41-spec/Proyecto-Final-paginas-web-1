@@ -3,145 +3,191 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TecnoGlobal - Contacto y Soporte</title>
+    <title>TecnoGlobal — Contacto y Soporte</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <header>
-        <nav aria-label="Navegación principal">
-            <div class="logo">Tecno<span>Global</span></div>
-            <ul>
-                <li><a href="index.html">Inicio</a></li>
-                <li><a href="about.html">Corporativo</a></li>
-                <li><a href="catalog.html">Catálogo de Activos</a></li>
-                <li><a href="contact.html" class="active">Contacto</a></li>
-            </ul>
-        </nav>
+    <header class="encabezado-sitio">
+        <div class="contenedor barra-navegacion">
+            <a href="index.html" class="marca-principal" aria-label="Inicio de TecnoGlobal">
+                <span class="marca-emblema" aria-hidden="true">TG</span>
+                <span class="marca-texto">
+                    <strong>TecnoGlobal</strong>
+                    <small>SERVIDORES · REDES · ALMACENAMIENTO</small>
+                </span>
+            </a>
+
+            <nav aria-label="Navegación principal">
+                <ul class="menu-principal">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="about.html">Corporativo</a></li>
+                    <li><a href="catalog.html">Catálogo</a></li>
+                    <li><a href="contact.html" class="activo">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
-    
-    <main>
-        <section class="card">
+
+    <main class="contenedor">
+        <section class="encabezado-pagina">
+            <span class="etiqueta-superior">ATENCIÓN CORPORATIVA</span>
             <h1>Mesa de Ayuda y Ventas Corporativas</h1>
             <p>Complete el formulario oficial para solicitudes de compras al por mayor, contratos de servidores o soporte técnico especializado.</p>
-            
-            <form id="contactForm" novalidate style="margin-top: 1.5rem;">
-                <div class="form-group">
-                    <label for="nombre">Nombre y Apellido Corporativo *</label>
-                    <input type="text" id="nombre" name="nombre" required minlength="3" placeholder="Ej. Kimber Alonzo">
-                    <span class="error-msg" id="error-nombre"></span>
-                </div>
-
-                <div class="form-group">
-                    <label for="email">Correo Electrónico *</label>
-                    <input type="email" id="email" name="email" required placeholder="kimber.alonzo@gmail.com">
-                    <span class="error-msg" id="error-email"></span>
-                </div>
-
-                <div class="form-group">
-                    <label for="asunto">Departamento Destino *</label>
-                    <select id="asunto" name="asunto" required>
-                        <option value="">Seleccione una división...</option>
-                        <option value="ventas">Ventas Corporativas y Licitaciones</option>
-                        <option value="soporte">Soporte de Infraestructura Global</option>
-                        <option value="logistica">Logística y Envíos Internacionales</option>
-                    </select>
-                    <span class="error-msg" id="error-asunto"></span>
-                </div>
-
-                <div class="form-group">
-                    <label for="mensaje">Detalle de Solicitud *</label>
-                    <textarea id="mensaje" name="mensaje" rows="4" required minlength="10" placeholder="Escriba los requerimientos técnicos de su empresa (mínimo 10 caracteres)..."></textarea>
-                    <span class="error-msg" id="error-mensaje"></span>
-                </div>
-
-                <button type="submit" class="btn">Enviar Requerimiento</button>
-                <div id="formFeedback" class="form-feedback" role="status"></div>
-            </form>
         </section>
 
-        <section class="card" style="margin-top: 2rem;">
-            <h2>Horarios y Canales de Operación Global</h2>
-            <div class="table-wrapper">
-                <table aria-label="Tabla de disponibilidad de centros de soporte corporativo">
-                    <thead>
-                        <tr>
-                            <th scope="col">Región / Turno</th>
-                            <th scope="col">Horario Operativo</th>
-                            <th scope="col">Canal de Contacto</th>
-                            <th scope="col">Nivel de Servicio</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <th scope="row">América / Turno Principal</th>
-                            <td>08:00 AM – 06:00 PM</td>
-                            <td>soporte.americas@gmail.com</td>
-                            <td>Prioridad Alta (Atención en 2 horas)</td>
-                        </tr>
-                        <tr>
-                            <th scope="row">Europa / Turno Extendido</th>
-                            <td>09:00 AM – 05:00 PM</td>
-                            <td>soporte.europa@gmail.com</td>
-                            <td>Prioridad Estándar</td>
-                        </tr>
-                        <tr>
-                            <th scope="row">Soporte Crítico 24/7</th>
-                            <td>24 Horas / 365 Días</td>
-                            <td>emergencias.datos@gmail.com</td>
-                            <td>Urgencias de Servidores</td>
-                        </tr>
-                    </tbody>
-                </table>
+        <section class="rejilla-dos-columnas">
+            <article class="tarjeta-seccion">
+                <div>
+                    <h2>Enviar Requerimiento</h2>
+                    <form id="formulario-requerimiento" class="formulario-contacto" novalidate>
+                        <div class="campo-formulario">
+                            <label for="nombre">Nombre y Apellido Corporativo *</label>
+                            <input type="text" id="nombre" name="nombre" placeholder="Ej. Kimber Alonzo" required>
+                        </div>
+
+                        <div class="campo-formulario">
+                            <label for="correo">Correo Electrónico *</label>
+                            <input type="email" id="correo" name="correo" placeholder="kimber.alonzo@gmail.com" required>
+                        </div>
+
+                        <div class="campo-formulario">
+                            <label for="departamento">Departamento Destino *</label>
+                            <select id="departamento" name="departamento" required>
+                                <option value="">Seleccione una división...</option>
+                                <option value="Ventas Corporativas y Cotizaciones">Ventas Corporativas y Cotizaciones</option>
+                                <option value="Soporte Técnico e Infraestructura">Soporte Técnico e Infraestructura</option>
+                                <option value="Logística y Despacho">Logística y Despacho</option>
+                            </select>
+                        </div>
+
+                        <div class="campo-formulario">
+                            <label for="detalle">Detalle de Solicitud *</label>
+                            <textarea id="detalle" name="detalle" rows="4" minlength="10" placeholder="Escriba los requerimientos técnicos de su empresa (mínimo 10 caracteres)" required></textarea>
+                        </div>
+
+                        <button type="submit" class="boton boton-primario">Enviar Requerimiento</button>
+                    </form>
+                    <div id="estado-envio" class="aviso-confirmacion" role="status" aria-live="polite" hidden></div>
+                </div>
+            </article>
+
+            <div class="bloque-estado">
+                <div class="bloque-estado-contenido">
+                    <span class="etiqueta-clara">OPERACIONES 24/7</span>
+                    <h2>Centro de Operaciones y Soporte</h2>
+                    <p>Nuestro equipo técnico coordina entregas, diagnósticos y soporte crítico en múltiples husos horarios.</p>
+                    <div class="bloque-estado-imagen">
+                        <img src="img/contacto-soporte.jpg" alt="Ingeniero revisando paneles de monitoreo y soporte técnico">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="tarjeta-seccion">
+            <div>
+                <img src="img/datos-ondas.jpg" alt="Red de monitoreo global de operaciones" class="tarjeta-foto">
+                <h2>Horarios y Canales de Operación Global</h2>
+                <div class="tabla-envoltura" style="padding: 0; box-shadow: none; margin-bottom: 0; margin-top: 0.85rem;">
+                    <table class="tabla-datos">
+                        <thead>
+                            <tr>
+                                <th>Región / Turno</th>
+                                <th>Horario Operativo</th>
+                                <th>Canal de Contacto</th>
+                                <th>Nivel de Servicio</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>América / Turno Principal</strong></td>
+                                <td>08:00 AM – 06:00 PM</td>
+                                <td>soporte.americas@gmail.com</td>
+                                <td>Prioridad Alta (Atención en 2 horas)</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Europa / Turno Extendido</strong></td>
+                                <td>09:00 AM – 05:00 PM</td>
+                                <td>soporte.europa@gmail.com</td>
+                                <td>Prioridad Estándar</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Soporte Crítico 24/7</strong></td>
+                                <td>24 Horas / 365 Días</td>
+                                <td>emergencias.datos@gmail.com</td>
+                                <td>Urgencias de Servidores</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
             </div>
         </section>
     </main>
 
-    <footer>
-        <p>&copy; 2026 TecnoGlobal Soluciones Corporativas S.A. Todos los derechos reservados.</p>
+    <footer class="pie-sitio">
+        <div class="contenedor pie-contenido">
+            <div class="pie-marca">
+                <div class="marca-principal">
+                    <span class="marca-emblema" aria-hidden="true">TG</span>
+                    <span class="marca-texto">
+                        <strong>TecnoGlobal</strong>
+                        <small>SERVIDORES · REDES · ALMACENAMIENTO</small>
+                    </span>
+                </div>
+                <p>Soluciones de infraestructura tecnológica y equipamiento empresarial con estándares estructurados.</p>
+            </div>
+
+            <div class="pie-columna">
+                <h4>NAVEGACIÓN</h4>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="about.html">Corporativo</a></li>
+                    <li><a href="catalog.html">Catálogo</a></li>
+                    <li><a href="contact.html">Contacto</a></li>
+                </ul>
+            </div>
+
+            <div class="pie-columna">
+                <h4>DIVISIONES</h4>
+                <ul>
+                    <li><a href="catalog.html#servidores">Servidores y Cómputo</a></li>
+                    <li><a href="catalog.html#redes">Redes y Conectividad</a></li>
+                    <li><a href="catalog.html#almacenamiento">Almacenamiento Crítico</a></li>
+                    <li><a href="contact.html">Soporte Técnico</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="contenedor pie-base">
+            <p>&copy; 2026 TecnoGlobal Soluciones Corporativas S.A. Todos los derechos reservados.</p>
+        </div>
     </footer>
 
     <script>
-        document.getElementById("contactForm").addEventListener("submit", function(e) {
-            e.preventDefault();
-            let valido = true;
+        (function () {
+            const formulario = document.getElementById("formulario-requerimiento");
+            const estado = document.getElementById("estado-envio");
 
-            const nombre = document.getElementById("nombre");
-            const email = document.getElementById("email");
-            const asunto = document.getElementById("asunto");
-            const mensaje = document.getElementById("mensaje");
-            const feedback = document.getElementById("formFeedback");
+            formulario.addEventListener("submit", function (evento) {
+                evento.preventDefault();
 
-            document.querySelectorAll(".error-msg").forEach(el => el.textContent = "");
-            feedback.className = "form-feedback";
-            feedback.textContent = "";
+                const nombre = formulario.nombre.value.trim();
+                const correo = formulario.correo.value.trim();
+                const departamento = formulario.departamento.value.trim();
+                const detalle = formulario.detalle.value.trim();
 
-            if (nombre.value.trim().length < 3) {
-                document.getElementById("error-nombre").textContent = "Ingrese un nombre válido de al menos 3 caracteres.";
-                valido = false;
-            }
+                if (!nombre || !correo || !departamento || detalle.length < 10) {
+                    estado.hidden = false;
+                    estado.className = "aviso-confirmacion aviso-error";
+                    estado.textContent = "Complete todos los campos obligatorios (mínimo 10 caracteres).";
+                    return;
+                }
 
-            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-            if (!emailRegex.test(email.value.trim())) {
-                document.getElementById("error-email").textContent = "Ingrese un correo electrónico válido (ej. cuenta@gmail.com).";
-                valido = false;
-            }
-
-            if (asunto.value === "") {
-                document.getElementById("error-asunto").textContent = "Debe seleccionar un departamento destino.";
-                valido = false;
-            }
-
-            if (mensaje.value.trim().length < 10) {
-                document.getElementById("error-mensaje").textContent = "El mensaje técnico debe poseer al menos 10 caracteres.";
-                valido = false;
-            }
-
-            if (valido) {
-                feedback.classList.add("success");
-                feedback.textContent = "¡Solicitud registrada con éxito! Un ejecutivo de cuenta se comunicará con usted a la brevedad.";
-                this.reset();
-            }
-        });
+                estado.hidden = false;
+                estado.className = "aviso-confirmacion";
+                estado.textContent = "✓ Requerimiento enviado correctamente.";
+                formulario.reset();
+            });
+        })();
     </script>
 </body>
 </html>
